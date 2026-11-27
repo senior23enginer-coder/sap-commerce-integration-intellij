@@ -42,3 +42,20 @@ See the GNU Lesser General Public License for more details.
 
 You should have received a copy of the GNU Lesser General Public License
 along with this program. If not, see <http://www.gnu.org/licenses/>.
+
+## Ficha del proyecto
+
+Plugin de IntelliJ IDEA para trabajar con proyectos SAP Commerce, compilado con Gradle.
+
+### Contenido
+
+- [src](./src), [gen](./gen), [resources](./resources), [rt-ant](./rt-ant), [build.gradle](./build.gradle), [common/build.gradle](./common/build.gradle), [rt-ant/build.gradle](./rt-ant/build.gradle).
+
+### Uso
+
+Consulta [build.gradle](./build.gradle) para conocer el entorno Java, los plugins y las tareas Gradle del proyecto.
+
+### Origen
+
+- [Repositorio de origen](https://github.com/mac2394q/sap-commerce-integration-intellij)
+- Licencia de origen en [COPYING](./COPYING), [COPYING.LESSER](./COPYING.LESSER).
